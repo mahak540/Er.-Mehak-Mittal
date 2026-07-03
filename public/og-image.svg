@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="36" fill="#060816"/>
+  <rect x="44" y="44" width="1112" height="542" rx="28" fill="url(#g)"/>
+  <path d="M220 430h200" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M250 370h260" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+  <rect x="218" y="164" width="220" height="108" rx="24" fill="#fff" fill-opacity="0.12"/>
+  <text x="220" y="250" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="78" font-weight="700">Er. Mehak</text>
+  <text x="220" y="318" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="36">AI Engineer · Full Stack Developer</text>
+  <text x="220" y="372" fill="#93c5fd" font-family="Inter, Arial, sans-serif" font-size="28">Founder of Yumontheway</text>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+</svg>
